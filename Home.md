@@ -2,7 +2,7 @@
 <br>
 Our main Algorithm of the pacmans game, which mainly checks for the main player the fastest way to his fruits with less interrupts in the way.
 <br><br>
-First we get into the **mainAlgo** function which basically responsible for route us to another functions :  meRout,cornerRout,fruitRout and algorithm. In the “Rout” functions we will get the information about which point “sees” which point and we will send this data to “algorithm” function.
+First we get into the ****mainAlgo**** function which basically responsible for route us to another functions :  meRout,cornerRout,fruitRout and algorithm. In the “Rout” functions we will get the information about which point “sees” which point and we will send this data to “algorithm” function.
 <br><br>
 **“meRout”** function will send to “checkBlocked” function so that the information about which point me can see will be gathered.
 <br><br>
