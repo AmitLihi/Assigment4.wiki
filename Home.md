@@ -19,6 +19,6 @@ If the fruit is blocked by an obstacle we will send the information about which 
 “gameGraph” is a class which with the help of Boaz ben moshe’s algorithm calculates the shortest path from a player to a fruit.
 <br><br>
 “changePoint” function is responsible of adding/subtracting from x/y so that the player won’t get stuck in the obstacle.
-
+<br><br><br>
 <img src="./example.png">
 <img src="./example.png" width="250px" height="310px">
